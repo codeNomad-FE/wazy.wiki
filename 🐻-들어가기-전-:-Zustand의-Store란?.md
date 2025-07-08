@@ -17,3 +17,5 @@ Zustand에서는 `create()` 함수를 통해 store를 만들며, 이 store에는
 Zustand 스토어를 사용하면 전역에서 상태를 쉽게 관리하고, **props drilling 없이도 상태를 공유**할 수 있다.
 
 💡 Zustand의 스토어 파일은 보통 `store/useXXXStore.ts` 형태로 `store` 폴더에 위치시켜 관리하는 것이 일반적인 패턴입니다.
+
+[다음으로](https://github.com/sprint15-part4-team5/codenomad/wiki/%F0%9F%90%BB-Zustand-%EA%B8%B0%EB%B3%B8-%EC%82%AC%EC%9A%A9%EB%B2%95)
