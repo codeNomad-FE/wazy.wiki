@@ -90,7 +90,7 @@ const increase = useCounterStore((state) => state.increase)
 
 ---
 
-## 🧠 요약
+### 🧠 요약
 
 | 기능 | 설명 |
 | --- | --- |
