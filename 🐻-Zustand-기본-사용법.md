@@ -68,3 +68,5 @@ const increase = useCounterStore((state) => state.increase)
 | `set()` | 상태 업데이트 함수 |
 | `get()` | 현재 상태 가져오기 (미사용 가능) |
 | 선택적 구독 | `(state) => state.xxx` 형태로 최적화 |
+
+[다음으로](https://github.com/sprint15-part4-team5/codenomad/wiki/%F0%9F%90%BB-Zustand-%EB%AF%B8%EB%93%A4%EC%9B%A8%EC%96%B4)
