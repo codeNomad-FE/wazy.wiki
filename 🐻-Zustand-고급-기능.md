@@ -89,3 +89,5 @@ authHttpClient.interceptors.request.use(
 | `shallow` | 객체를 얕은 비교로 리렌더 최소화 | `useStore` 내부 | React 렌더링 최적화 |
 | `subscribe` | 상태 변경 감지 (리스너 실행) | 컴포넌트 외부도 가능 | 이벤트 핸들링용 |
 | `getState()` | 현재 상태 동기적으로 가져오기 | 어디서나 가능 | 현재 값 snapshot |
+
+[다음으로](https://github.com/sprint15-part4-team5/codenomad/wiki/%F0%9F%90%BB-Zustand-%EC%82%AC%EC%9A%A9-%EC%8B%9C-%EC%B0%B8%EA%B3%A0-%EC%82%AC%ED%95%AD)
