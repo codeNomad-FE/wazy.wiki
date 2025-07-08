@@ -161,6 +161,5 @@ export const useCountStore = create<CountState>()(
 | `immer` | 상태를 직접 수정하듯 작성해도 내부적으로 `produce()`로 불변성 자동 유지 |
 | `devtools` | Redux DevTools 연동으로 상태 추적 및 디버깅 기능 제공 |
 
----
 
 [다음으로](https://github.com/sprint15-part4-team5/codenomad/wiki/%F0%9F%90%BB-Zustand-%EA%B3%A0%EA%B8%89-%EA%B8%B0%EB%8A%A5)
