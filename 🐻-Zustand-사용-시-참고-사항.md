@@ -61,3 +61,38 @@ if (typeof window !== 'undefined') {
 }
 ```
 > ✅ SSR 페이지에서 zustand 상태를 조정하고 싶다면 이 hydrate 로직이 필요할 수 있어.
+
+### ✅ Slice 패턴이란?
+- Zustand의 store를 여러 기능 단위(slice)로 나누고, 이를 하나의 store로 조합하는 구조입니다.
+
+```ts
+// 예: authSlice.ts
+export const createAuthSlice = (set, get) => ({
+  user: null,
+  login: (user) => set({ user }),
+  logout: () => set({ user: null }),
+});
+
+---
+// store.ts
+import { create } from 'zustand';
+import { createAuthSlice } from './authSlice';
+import { createTodoSlice } from './todoSlice';
+
+export const useStore = create()((...a) => ({
+  ...createAuthSlice(...a),
+  ...createTodoSlice(...a),
+}));
+
+```
+
+
+### ✅ Zustand에서 Slice 패턴을 사용하는 이유
+
+| 이유 | 설명 |
+|------|------|
+| **1. 관심사의 분리**<br>(Separation of Concerns) | 인증, 할 일, 테마 등 기능별 상태를 각각의 slice로 나누어 <br>코드의 **가독성**과 **유지보수성**을 높일 수 있습니다. |
+| **2. 스토어 확장성 향상** | slice를 추가하는 방식으로 기능을 확장할 수 있어, <br>store 구조가 **복잡해지지 않고 깔끔하게 유지**됩니다. |
+| **3. 타입 추론에 유리**<br>(Type Inference) | slice별로 상태와 액션의 타입을 관리하면, <br>전체 store의 타입을 **정확하게 추론**할 수 있습니다. |
+| **4. 코드 재사용성 증가** | 각 slice는 독립적으로 구성되므로, <br>**테스트나 다른 프로젝트에서 재사용이 용이**합니다. |
+| **5. 협업 효율성 증가** | 기능 단위로 파일이 분리되어 있어 <br>**병합 충돌이 줄고 역할 분담이 명확**해집니다. |
